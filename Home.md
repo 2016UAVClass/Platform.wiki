@@ -9,18 +9,12 @@ flight stability - how to fly, tune controllers, modeling
 
 Contact List:
 
-Conor Joplin        636.541.2237
-
-Jason Xiong         865.368.3656
-
-Andrew Hoofnagle    914.582.4698
-
-Matt Black          516.205.1607
-
-Drew Martin         717.877.6901
-
-Joshua Zink-Duda    314.971.5640
-
-Ali Mohd Rozaiddin  615.554.8603
+Conor Joplin        636.541.2237  
+Jason Xiong         865.368.3656  
+Andrew Hoofnagle    914.582.4698  
+Matt Black          516.205.1607  
+Drew Martin         717.877.6901  
+Joshua Zink-Duda    314.971.5640  
+Ali Mohd Rozaiddin  615.554.8603  
 
 Requirements: https://docs.google.com/spreadsheets/d/1ufqJS3WbIeS82vyE_qV7eeFVhtlOHTh4jLtMdbVlFs0/edit?usp=sharing
