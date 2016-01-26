@@ -2,9 +2,9 @@ Welcome to the Platform wiki!
 
 Platform Teams:
 
-Navigation - managing waypoints, avoid nofly zones
-mission supervision/diagnostics - GCS, handoffs etc.
-flight stability - how to fly, tune controllers, modeling
+Navigation - managing waypoints, avoid nofly zones  
+mission supervision/diagnostics - GCS, handoffs etc.  
+flight stability - how to fly, tune controllers, modeling  
 
 
 Contact List:
